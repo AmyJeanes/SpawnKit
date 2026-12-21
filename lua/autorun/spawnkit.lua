@@ -1,8 +1,8 @@
 SpawnKit = SpawnKit or {}
 
-SpawnKit.MaxWeapons = 32
+SpawnKit.MaxWeapons = 128
 SpawnKit.MaxClips = 99
-SpawnKit.MaxPresets = 16
+SpawnKit.MaxPresets = 32
 
 ---@class SpawnKitData
 ---@field enabled boolean

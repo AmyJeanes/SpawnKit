@@ -852,7 +852,7 @@ function SpawnKit.BuildPanel(panel)
 end
 
 net.Receive("spawnkit.sync", function()
-    local data = util.JSONToTable(net.ReadString() or "", false, true)
+    local data = util.JSONToTable(util.Decompress(net.ReadData(net.ReadUInt(16))) or "", false, true)
     if not istable(data) then return end
 
     local ammo = {}

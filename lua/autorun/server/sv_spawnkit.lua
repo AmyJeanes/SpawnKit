@@ -151,8 +151,11 @@ end)
 
 ---@param ply Player
 local function sync(ply)
+    -- Compressed because a full kit plus full presets can pass the 64 KB net message limit as plain JSON
+    local data = util.Compress(util.TableToJSON(SpawnKit.GetKit(ply)))
     net.Start("spawnkit.sync")
-    net.WriteString(util.TableToJSON(SpawnKit.GetKit(ply)))
+    net.WriteUInt(#data, 16)
+    net.WriteData(data, #data)
     net.Send(ply)
 end
 
