@@ -19,7 +19,7 @@ permissions:
 
 jobs:
   publish:
-    uses: AmyJeanes/gmod-addon-tools/.github/workflows/publish-workshop.yml@037f9f4693521fed83fe04f1f5e7473ad1d9e890 # v0.33.9
+    uses: AmyJeanes/gmod-addon-tools/.github/workflows/publish-workshop.yml@9f2bd7c082352332afd3381b8ed1e1f361a6550a # v0.33.11
     with:
       addon: "SpawnKit"
       workshop_id: ${{ vars.STABLE_WORKSHOP_ID }}
